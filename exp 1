@@ -1,0 +1,669 @@
+1.Build a responsive web application for shopping cart with registration.
+
+a) index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <title>Home - FBS</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <header>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tr>
+                <th width="20%"><img src="fbs.png" alt="FBS LOGO"  width="130" height="100"/></th>
+                <th colspan=4>
+                <h1 style="color:white;">FBS - WORLD BEST ONLINE EBOOKS WEBSITE</h1>
+                </th>
+                </tr>
+                </table>
+            </header>
+            <nav>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tbody align="center"  style="font-weight:bold;font-size:18px;"">
+                <tr>
+                <td width="20%"><hr><a href="index.html">Home</a><hr></td>
+                <td width="20%"><hr><a href="login.html">Login</a><hr></td>
+                <td width="20%"><hr><a href="registration.html">Registration</a><hr></td>
+                <td width="20%"><hr><a href="cart.html" >Cart</a><hr></td>
+                </tr>
+                </tbody>
+                </table>
+            </nav>
+        </div>
+        <div class="container1">
+            <div class="sidebar1"></div>
+            <div class="container2">
+                <main>
+                    <center>
+                    <h2>Welcome to FBS e-Book's Website</h2>
+                        <p>Shopping at <font size=5>FBS</font> can be both <font size=5>fun</font>
+                        and <font size=5>savings</font>.</br>Shop with us in this special <font
+                        size=5>discount</font> season and save upto <font size=5>90%</font> on all your
+                        purchases.</br></p>
+                    <br/><br/><br/><br/><br/><br/><br/><br/>
+                </main>
+            </div>
+            <div class="sidebar2"></div>
+        </div> 
+        <footer><font color="white">(C) 2024 All rights reserved by FBS ebooks</font></footer>
+    </div>
+</body>
+</html>
+
+b) login.html
+
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <title>Login - FBS</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <header>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tr>
+                <th width="20%"><img src="fbs.png" alt="FBS LOGO"  width="130" height="100"/></th>
+                <th colspan=4>
+                <h1 style="color:white;">FBS - WORLD BEST ONLINE EBOOKS WEBSITE</h1>
+                </th>
+                </tr>
+                </table>
+            </header>
+            <nav>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tbody align="center"  style="font-weight:bold;font-size:18px;"">
+                <tr>
+                <td width="20%"><hr><a href="index.html">Home</a><hr></td>
+                <td width="20%"><hr><a href="login.html">Login</a><hr></td>
+                <td width="20%"><hr><a href="registration.html">Registration</a><hr></td>
+                <td width="20%"><hr><a href="cart.html" >Cart</a><hr></td>
+                </tr>
+                </tbody>
+                </table>
+            </nav>
+        </div>
+        <div class="container1">
+            <div class="sidebar1"></div>
+            <div class="container2">
+                <main>
+                    <center><br>
+                    <h3> Login Details</h3> <br/>
+                        <form name="f1">
+                            <table width="100%" align="center" >
+                            <tr>
+                            <td> User Name : </td>
+                            <td> <input type="text" name="username"></td>
+                            </tr>
+                            <tr><td><br></td></tr>
+                            <tr>
+                            <td> Password : </td>
+                            <td> <input type="password" name="password"></td>
+                            </tr>
+                            <tr><td><br></td></tr>
+                            <tr><td></td>
+                            <td><input type="submit" value="SUBMIT">
+                            <input type="reset" value="RESET"></td>
+                            </tr>
+                            </table>
+                        </form>
+                    </center>
+                </main>
+            </div>
+            <div class="sidebar2"></div>
+        </div> 
+        <footer><font color="white">(C) 2024 All rights reserved by FBS ebooks</font></footer>
+    </div>
+</body>
+</html>
+  
+
+2.Build a responsive web application for shopping cart with registration.
+
+a) registration.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <title>Registration - FBS</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <header>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tr>
+                <th width="20%"><img src="fbs.png" alt="FBS LOGO"  width="130" height="100"/></th>
+                <th colspan=4>
+                <h1 style="color:white;">FBS - WORLD BEST ONLINE EBOOKS WEBSITE</h1>
+                </th>
+                </tr>
+                </table>
+            </header>
+            <nav>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tbody align="center"  style="font-weight:bold;font-size:18px;"">
+                <tr>
+                <td width="20%"><hr><a href="index.html">Home</a><hr></td>
+                <td width="20%"><hr><a href="login.html">Login</a><hr></td>
+                <td width="20%"><hr><a href="registration.html">Registration</a><hr></td>
+                <td width="20%"><hr><a href="cart.html" >Cart</a><hr></td>
+                </tr>
+                </tbody>
+                </table>
+            </nav>
+        </div>
+        <div class="container1">
+            <div class="sidebar1"></div>
+            <div class="container2">
+                <main>
+                    <center><br>
+                        <h3>Registration Form </h3>
+                        <br/>
+                        <form name="f1">
+                        <table cellpadding="1" align="center" >
+                        <tr><td> Name:*</td>
+                        <td><input type="text" name="username"></td></tr>
+                        <tr><td>Password:*</td>
+                        <td><input type="password" name="password"></td></tr>
+                        <tr><td>Email ID:*</td>
+                        <td><input type="text" name="email"></td></tr>
+                        <tr><td>Phone Number:*</td>
+                        <td><input type="text" name="phno"></td></tr>
+                        <tr><td valign="top">Gender:*</td>
+                        <td><input type="radio" name="radio" value="1">Male &nbsp;&nbsp;
+                        <input type="radio" name="radio" value="2">Female</td></tr>
+                        <tr> <td valign="top">Language Known:*</td>
+                        <td> <input type="checkbox" name="checkbox" value="English">English<br/> 
+                        <input type="checkbox" name="checkbox" value="Telugu">Telugu<br>
+                        <input type="checkbox" name="checkbox" value="Hindi">Hindi<br>
+                        <input type="checkbox" name="checkbox" value="Tamil">Tamil
+                        </td></tr>
+                        <tr> <td valign="top">Address:*</td>
+                        <td><textarea name="address"></textarea></td>
+                        <tr><td></td><td><input type="submit" value="submit" hspace="10">
+                        <input type="reset" value="reset"></td></tr>
+                        <tr> <td colspan=2 >*<font color="#FF0000">fields are mandatory</font>
+                        </td>
+                        </tr>
+                        </table>
+                        </form>
+                    </center>
+                </main>
+            </div>
+            <div class="sidebar2"></div>
+        </div> 
+        <footer><font color="white">(C) 2024 All rights reserved by FBS ebooks</font></footer>
+    </div>
+</body>
+</html>
+
+
+3.Build a responsive web application for shopping cart with registration.
+
+a) Cart.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <title>Cart - FBS</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <header>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tr>
+                <th width="20%"><img src="fbs.png" alt="FBS LOGO"  width="130" height="100"/></th>
+                <th colspan=4>
+                <h1 style="color:white;">FBS - WORLD BEST ONLINE EBOOKS WEBSITE</h1>
+                </th>
+                </tr>
+                </table>
+            </header>
+            <nav>
+                <table width="100%" align="center" cellpadding="0" cellspacing="2">
+                <tbody align="center"  style="font-weight:bold;font-size:18px;"">
+                <tr>
+                <td width="20%"><hr><a href="index.html">Home</a><hr></td>
+                <td width="20%"><hr><a href="login.html">Login</a><hr></td>
+                <td width="20%"><hr><a href="registration.html">Registration</a><hr></td>
+                <td width="20%"><hr><a href="cart.html" >Cart</a><hr></td>
+                </tr>
+                </tbody>
+                </table>
+            </nav>
+        </div>
+        <div class="container1">
+            <div class="sidebar1"></div>
+            <div class="container2">
+                <main>
+                     <center>
+                    <h3>Cart</h3>
+                        <table width="100%" align="center" >
+                        <tbody>
+                        <tr>
+                        <th width="40%"><hr>BookName<hr></th>
+                        <th width="20%"><hr>Price<hr></th>
+                        <th width="20%"><hr>Quantity<hr></th>
+                        <th width="20%"><hr>Amount<hr></th> </tr>
+                        </tbody>
+                        <tbody align=center>
+                        <tr> <td>Java Programming </td>
+                        <td>Rs. 2300/-</td>
+                        <td>2</td>
+                        <td>Rs. 4600/-</td></tr>
+                        <tr><td>Web Technologies</td>
+                        <td>Rs. 3000/-</td>
+                        <td>1</td>
+                        <td>Rs. 3000/-</td></tr>
+                        <tr><td></td>
+                        <td><hr><font color="#996600">Total Amount:</font><hr></td>
+                        <td><hr>3<hr></td>
+                        <td><hr>Rs. 7600/-<hr></td> </tr>
+                        </tbody>
+                        </table>
+                    </center>
+                </main>
+            </div>
+            <div class="sidebar2"></div>
+        </div> 
+        <footer><font color="white">(C) 2024 All rights reserved by FBS ebooks</font></footer>
+    </div>
+</body>
+</html>
+
+
+b) style.html
+
+
+body{
+  font-family: monospace;
+}
+  
+main {
+  background-color: #efefef;
+  color: #330000;
+  margin-left: 10px;
+  height: 60vh;
+}
+
+ header, footer {
+  background-color: #000d57;
+  color: #fff;
+  padding: 1rem;
+  height: 50px;
+}
+  
+header, nav{
+  margin-bottom: 10px;
+  flex-basis: 50%;
+}
+  
+footer{
+  margin-top: 10px;
+}
+nav {
+  background-color: #fff;
+  color: #000;
+  padding: 1rem;
+  height: 20px;
+}
+  
+.sidebar1, .sidebar2 {
+  flex-basis: 10%;
+  background-color: #fff;
+  color: #000;
+}
+
+.sidebar2{
+  margin-left: 10px;
+}
+
+.container1{
+  display: flex;
+}
+  
+.container2 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+header, nav, main, .sidebar1, .sidebar2, footer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+4.Use JavaScript for doing client-side validation of the pages implemented in Experiment 1 and Experiment 2
+
+<html>
+<head>
+    <title> Welcome to NNRG e-Book's website</title>
+    <script language="javascript">
+    function validate() {
+        // username validation
+        var uname = f1.username.value;
+        if (uname.length<=0)
+        {
+            alert("Please Enter UserName");
+            f1.username.focus();
+            return false;
+        }
+        if (uname.length < 8)
+        {
+            alert("Please enter UserName not less than 8");
+            f1.username.focus();
+            return false;
+        }
+        //password validation
+        var pwd = f1.password.value;
+        if (pwd.length<=0)
+        {
+            alert("Please Enter password");
+            f1.password.focus();
+            return false;
+        }
+        if (pwd.length < 6)
+        {
+            alert("Please enter Password not less than 6");
+            f1.password.focus();
+            return false;
+        }
+        // email validation
+        var email = f1.email.value;
+        if (email.length<=0)
+        {
+            alert("Please Enter email");
+            f1.email.focus();
+            return false;
+        }
+        else {
+            let eflag=false;
+            for(i=0;i<email.length;i++) {
+                if(email.charAt(i)=="@") 
+                    { 
+                        eflag=true;
+                    }
+            }
+                if(!(eflag)) 
+                { 
+                    alert("Please enter a valid Email ID"); 
+                    f1.email.focus(); 
+                    return false; 
+                }
+        }
+        // phone number validation
+        var phno = f1.phno.value;
+        if (phno.length<=0)
+        {
+            alert("Please Enter Phone Number");
+            f1.phno.focus();
+            return false;
+        }
+        if (isNaN(phno))
+        {
+            alert("Please Enter Valid Phone Number");
+            f1.phno.focus();
+            return false;
+        }
+        if (phno.length != 10)
+        {
+            alert("Please Enter Valid Phone Number");
+            f1.phno.focus();
+            return false;
+        }
+        // gender validation
+        let flag=false; 
+        for(i=0;i<f1.gen.length;i++) 
+            if(f1.gen[i].checked)
+                flag=true; 
+        if(!(flag)) 
+        { 
+        alert("Please choose a Gender"); 
+        return false; 
+        }
+        // Language validation
+        flag=false; 
+        for(i=0;i<f1.lang.length;i++) 
+            if(f1.lang[i].checked)
+                flag=true; 
+        if(!(flag)) 
+        { 
+        alert("Please select at least one of the Language options."); 
+        return false; 
+        }
+        // address validation
+        var addr = f1.address.value;
+        if (addr.length<=0)
+        {
+            alert("Please Enter address");
+            f1.address.focus();
+            return false;
+        }
+        // to display Success message
+        alert("Registration Successful");
+    }
+    </script>
+</head>
+<body>
+<center><br>
+    <h3>Registration Form </h3>
+    <br/>
+    <form name="f1">
+    <table cellpadding="1" align="center" >
+    <tr><td> User Name:*</td>
+    <td><input type="text" name="username"></td></tr>
+    <tr><td>Password:*</td>
+    <td><input type="password" name="password"></td></tr>
+    <tr><td>Email ID:*</td>
+    <td><input type="text" name="email"></td></tr>
+    <tr><td>Phone Number:*</td>
+    <td><input type="text" name="phno"></td></tr>
+    <tr><td valign="top">Gender:*</td>
+    <td><input type="radio" name="gen" value="Male">Male &nbsp;&nbsp;
+    <input type="radio" name="gen" value="Female">Female</td></tr>
+    <tr> <td valign="top">Language Known:*</td>
+    <td> <input type="checkbox" name="lang" value="English">English<br/> 
+    <input type="checkbox" name="lang" value="Telugu">Telugu<br>
+    <input type="checkbox" name="lang" value="Hindi">Hindi<br>
+    <input type="checkbox" name="lang" value="Tamil">Tamil
+    </td></tr>
+    <tr> <td valign="top">Address:*</td>
+    <td><textarea name="address"></textarea></td>
+    <tr><td></td><td><input type="button" value="SUBMIT" hspace="10" onclick="validate()">
+    <input type="reset" value="RESET"></td></tr>
+    <tr> <td colspan=2 >*<font color="#FF0000">fields are mandatory</font>
+    </td>
+    </tr>
+    </table>
+    </form>
+</center>
+</body>
+</html>
+
+5.Develop a Java standalone application that connects with the database (Oracle/MySQL) and perform the CRUD operation on the database tables.
+
+
+MySQL Code:
+
+sql> CREATE TABLE IF NOT EXISTS student (
+s_id INT PRIMARY KEY,
+s_nameVARCHAR(255),
+s_addressVARCHAR(255)
+);
+
+
+Java Code
+
+InsertData.java
+
+import java.sql.*;
+import java.util.Scanner;
+
+public class InsertData {
+    public static void main(String[] args) {
+        try (Connection con = DriverManager.getConnection("jdbc:mysql://localhost/mydb", "root", "");
+             Statements = con.createStatement()) {
+
+            Scanner sc = new Scanner(System.in);
+            System.out.println("Inserting Data into student table:");
+            System.out.println("________________________________________");
+
+            System.out.print("Enter student id: ");
+            int sid = sc.nextInt();
+            System.out.print("Enter student name: ");
+            String sname = sc.next();
+            System.out.print("Enter student address: ");
+            String saddr = sc.next();
+
+            String insertQuery = "INSERT INTO student VALUES(" + sid + ",'" + sname + "','" + saddr + "')";
+            s.executeUpdate(insertQuery);
+
+            System.out.println("Data inserted successfully into student table");
+
+        } catch (SQLException err) {
+            System.out.println("ERROR: " + err);
+        }
+    }
+}
+  
+
+
+Output :
+Inserting Data into student table:
+________________________________________
+Enter student id: 101
+Enter student name: John Doe
+Enter student address: 123 Main Street
+Data inserted successfully into student table
+
+UpdateData.java
+
+import java.sql.*;
+import java.util.Scanner;
+
+public class UpdateData {
+    public static void main(String[] args) {
+        try (Connection con = DriverManager.getConnection("jdbc:mysql://localhost/mydb", "root", "");
+             Statements = con.createStatement()) {
+
+            Scanner sc = new Scanner(System.in);
+            System.out.println("Update Data in student table:");
+            System.out.println("________________________________________");
+
+            System.out.print("Enter student id: ");
+            int sid = sc.nextInt();
+            System.out.print("Enter student name: ");
+            String sname = sc.next();
+            System.out.print("Enter student address: ");
+            String saddr = sc.next();
+
+            String updateQuery = "UPDATE student SET s_name='" + sname + "', s_address='" + saddr + "' WHERE s_id=" + sid;
+            s.executeUpdate(updateQuery);
+
+            System.out.println("Data updated successfully");
+
+        } catch (SQLException err) {
+            System.out.println("ERROR: " + err);
+        }
+    }
+}
+
+  
+
+
+Output :
+Update Data in student table:
+________________________________________
+Enter student id: 101
+Enter student name: Jane Doe
+Enter student address: 456 Broad Street
+Data updated successfully
+
+DeleteData.java
+
+import java.sql.*;
+import java.util.Scanner;
+
+public class DeleteData {
+    public static void main(String[] args) {
+        try (Connection con = DriverManager.getConnection("jdbc:mysql://localhost/mydb", "root", "");
+             Statements = con.createStatement()) {
+
+            Scanner sc = new Scanner(System.in);
+            System.out.println("Delete Data from student table:");
+            System.out.println("________________________________________");
+
+            System.out.print("Enter student id: ");
+            int sid = sc.nextInt();
+
+            String deleteQuery = "DELETE FROM student WHERE s_id=" + sid;
+            s.executeUpdate(deleteQuery);
+
+            System.out.println("Data deleted successfully");
+
+        } catch (SQLException err) {
+            System.out.println("ERROR: " + err);
+        }
+    }
+}
+  
+
+
+Output :
+Delete Data from student table:
+______________________________________
+Enter student id: 101
+Data deleted successfully
+
+DisplayData.java
+
+import java.sql.*;
+
+public class DisplayData {
+    public static void main(String[] args) {
+        try (Connection con = DriverManager.getConnection("jdbc:mysql://localhost/mydb", "root", "");
+             Statement s = con.createStatement()) {
+
+            ResultSet rs = s.executeQuery("SELECT * FROM student");
+            if (rs != null) {
+                System.out.println("SID \t STU_NAME \t ADDRESS");
+                System.out.println("________________________________________");
+
+                while (rs.next()) {
+                    System.out.println(rs.getString("s_id") + " \t " + rs.getString("s_name") + " \t " + rs.getString("s_address"));
+                    System.out.println("________________________________________");
+                }
+            }
+
+        } catch (SQLException err) {
+            System.out.println("ERROR: " + err);
+        }
+    }
+}
+  
+
+
+Output :
+SID STU_NAME ADDRESS
+________________________________________
+102 Alice Smith 789 Oak Avenue
+________________________________________
+103 Bob Johnson 567 Pine Road
+________________________________________
